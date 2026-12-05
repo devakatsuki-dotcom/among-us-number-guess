@@ -5,11 +5,11 @@ const instructions = [
     "Easy Mode: You have 5 minutes to find the secret number.",
     "Medium Mode: You have 3 minutes to find the secret number.",
     "Hard Mode: You have only 1 minute to find the secret number.",
-    "But beware! The Among Us character may randomly lie about your guess.",
-    "Whenever the character lies, its body will turn red. Stay alert!",
-    "A red body means the current hint is a lie, so don't trust it!",
+    "But beware! I may randomly lie about your guess.",
+    "Whenever I lie, my body will turn red. Stay alert!",
+    "A red body means the current hint is a lie. In that case, don't trust me!",
     "Guess the correct number before time runs out to win the game.",
-    "Choose your difficulty, Crewmate, and may the best detective win!"
+    "Choose your difficulty, Crewmate, and may you win!"
 ];
 
 
@@ -99,6 +99,7 @@ function chooseGameMode() {
         result = await callInstructions();
         insbox.style.display = "none";
         if (result == "InstructionsDone") {
+            document.querySelector(".skip").style.display = "none";
             difficultyDropDown.classList.toggle("active");
             result = await getValue()
             if (result != "") {
@@ -246,7 +247,7 @@ function gameStatus(status, tries) {
 
     h4.innerHTML = `
         <h5> • You ${statusGame}!! •</h5>
-        <h5> • Your num : ${num} •</h5>
+        ${statusGame == "Win" ? `<h5> • Your num : ${num} •</h5>` : ""}
         <h5> • Correct num : ${randomNumber} •</h5>
         <h5> • Total time : ${totTime}s •</h5>
         <h5> • Total Tries : ${totalTries}. •</h5>
