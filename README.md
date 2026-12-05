@@ -2,7 +2,7 @@
 
 A fun, timed number-guessing game inspired by **Among Us**, built using HTML, CSS, and JavaScript.
 
-Your mission is simple: guess the secret number before the timer runs out. But there's a catch — your crewmate might lie about the hints! Keep an eye on its color, think carefully, and don't trust every clue you receive. 😈
+Your mission is simple: guess the secret number before the timer runs out. But there's a catch, your crewmate might lie about the hints! Keep an eye on its color, think carefully, and don't trust every clue you receive. 😈
 
 ## 🎮 Features
 
@@ -100,4 +100,4 @@ This project is open source. A license has not yet been selected; add a license 
 
 **Made with ❤️, JavaScript, and a suspicious crewmate.**
 
-*Trust the logic, question the hints, and catch the impostor!* 🚀
+*Trust the logic, question the hints, and win the game!* 🚀
