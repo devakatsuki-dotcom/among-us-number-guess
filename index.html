@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="timer-bar">
+            <div class="timer">
+                <div class="minutes">00</div>
+                <div class="colon">:</div>
+                <div class="seconds">00</div>
+
+            </div>
+
+        </div>
+    </header>
+    <main>
+        <div class="amongUsBody">
+            <div class="bag changeColor">
+                <div class="body changeColor">
+                    <div class="glass"></div>
+
+                </div>
+            </div>
+            <div class="legs">
+                <div class="left changeColor"></div>
+                <div class="right changeColor"></div>
+            </div>
+        </div>
+        <div class="communicationBox">
+            <div class="instructionBox">
+                <h4></h4>
+
+            </div>
+            <div class="difficultyDropDown">
+                <label class="title" for="difficulty">Choose Your Difficulty:</label>
+
+                <select id="difficulty" name="difficulty">
+                    <option value="" disabled selected>Select Difficulty</option>
+                    <option value="easy">Easy — 5 Minutes</option>
+                    <option value="medium">Medium — 3 Minutes</option>
+                    <option value="hard">Hard — 1 Minute</option>
+                </select>
+            </div>
+            <input type="number" name="userNum" class="userNumber">
+
+        </div>
+        <button class="skip">
+            SKIP
+        </button>
+        <button class="resetBtn" id="resetGame">
+            ↻ RESET GAME
+        </button>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
